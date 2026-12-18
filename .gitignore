@@ -1,0 +1,16 @@
+# Environment variables
+.env
+
+# Dependencies
+/vendor/
+
+# Private uploads
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
